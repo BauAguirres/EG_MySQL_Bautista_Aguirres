@@ -1,0 +1,19 @@
+
+
+1) mysqli_connect()
+
+2) El nombre del host o servidor ($hostname), el nombre de usuario de la base de datos ($nombreUsuario) y la contraseña ($contraseña).
+
+3) mysqli_select_db()
+
+4) El identificador de conexión obtenido con mysqli_connect() y el nombre de la base de datos a usar.
+
+5) Ejecutar una consulta SQL sobre la base de datos seleccionada (SELECT, INSERT, UPDATE, DELETE).
+
+6) El identificador de conexión y una cadena de texto con la consulta SQL.
+
+7) Detener la ejecución del script y mostrar un mensaje cuando la consulta falla.
+
+8) Devolver el último mensaje de error de MySQL, para saber qué salió mal.
+
+9) El while recorre el conjunto de resultados fila por fila. En cada vuelta, mysqli_fetch_array($vResultado) toma una fila y la guarda en $fila como array; cuando ya no quedan filas devuelve false y el bucle termina. Dentro se imprime cada columna en una celda <td> accediendo por índice ($fila[0], $fila[1], etc.). Al terminar, mysqli_free_result() libera la memoria del resultado y mysqli_close() cierra la conexión.
